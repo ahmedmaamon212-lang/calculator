@@ -1,0 +1,41 @@
+.container {
+    background-color: black;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin: auto;
+    border-radius: 10px;
+}
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+.buttons div {
+    display: flex;
+    gap: 5px;
+
+}
+button {
+    font-size: 50px;
+    width: 100px;
+    height: 100px;
+}
+
+.clear_but {
+    font-size: 40px;
+}
+
+.screen {
+    width: 100%;
+    font-size: 30px;
+    font-weight: 800;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 60px;
+    background-color: gold;
+}

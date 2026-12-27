@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="screen">
+
+        </div>
+        <div class="buttons">
+            <div>
+                <button class="but_1" onclick="document.querySelector('.screen').append(1)">1</button>
+                <button class="but_2" onclick="document.querySelector('.screen').append(2)">2</button>
+                <button class="but_3" onclick="document.querySelector('.screen').append(3)">3</button>
+                <button class="clear_but" onclick="document.querySelector('.screen').textContent = ''">clear</button>
+            </div>  
+            <div>
+                <button class="but_4" onclick="document.querySelector('.screen').append(4)">4</button>
+                <button class="but_5" onclick="document.querySelector('.screen').append(5)">5</button>
+                <button class="but_6" onclick="document.querySelector('.screen').append(6)">6</button>
+                <button class="divide" onclick="doMathOrAppendDivide()">/</button>
+            </div>
+            <div>
+                <button class="but_7" onclick="document.querySelector('.screen').append(7)">7</button>
+                <button class="but_8" onclick="document.querySelector('.screen').append(8)">8</button>
+                <button class="but_9" onclick="document.querySelector('.screen').append(9)">9</button>
+                <button class="times" onclick="doMathOrAppendTimes()">*</button>
+            </div>
+            <div>
+                <button class="but_0" onclick="document.querySelector('.screen').append(0)">0</button>
+                <button class="equal" onclick="doMath()">=</button>
+                <button class="plus" onclick="doMathOrAppendPlus()">+</button>
+                <button class="minus" onclick="doMathOrAppendMinus()">-</button>
+            </div>
+        </div>
+    </div>
+    <script src="javascript.js">
+     
+    </script>
+</body>
+</html>
